@@ -1,0 +1,217 @@
+:root {
+  --brand-primary: #2563eb; 
+  --brand-secondary: #111827;
+  --brand-accent: #22c55e;
+  --neutral-100: #f8fafc;
+  --neutral-200: #eef2f7;
+  --neutral-300: #e2e8f0;
+  --neutral-600: #4b5563;
+  --neutral-700: #374151;
+  --card-radius: 12px;
+  --transition-base: 150ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--neutral-100);
+  color: var(--neutral-700);
+  line-height: 1.6;
+}
+
+.bg-surface {
+  background: radial-gradient(circle at 20% 20%, rgba(37, 99, 235, 0.08), transparent 30%),
+              radial-gradient(circle at 80% 0%, rgba(34, 197, 94, 0.06), transparent 25%),
+              var(--neutral-100);
+}
+
+.auth-card {
+  max-width: 1024px;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  animation: fadeUp 240ms ease;
+  background-color: #fff;
+}
+
+.gradient-panel {
+  background: linear-gradient(135deg, var(--brand-primary), #0f172a);
+}
+
+.input-group-text {
+  border-right: 0;
+  color: var(--neutral-600);
+}
+
+.input-group .form-control {
+  border-left: 0;
+}
+
+.input-group .form-control:focus {
+  box-shadow: none;
+  border-color: var(--brand-primary);
+}
+
+.password-group .toggle-password {
+  border-left: 0;
+}
+
+.btn-primary {
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
+  box-shadow: 0 10px 25px -12px rgba(37, 99, 235, 0.65);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px -14px rgba(37, 99, 235, 0.75);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-ghost {
+  border: 1px dashed var(--neutral-300);
+  color: var(--neutral-700);
+  background: transparent;
+}
+
+.btn-outline-secondary {
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.btn-outline-secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -15px rgba(17, 24, 39, 0.3);
+}
+
+.form-control,
+.input-group-text {
+  border-radius: 10px !important;
+}
+
+.form-control:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.alert.placeholder-glow {
+  min-height: 52px;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.alert-placeholder-enter {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.alert-placeholder-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.strength-meter .progress {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--neutral-200);
+}
+
+.strength-meter .progress-bar {
+  transition: width 200ms ease, background-color 200ms ease;
+  background: var(--brand-accent);
+}
+
+.otp-group .form-control {
+  width: 52px;
+  height: 64px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.otp-group .form-control:focus {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.readme-block ul {
+  margin-bottom: 0;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.shadow-lg {
+  box-shadow: 0 20px 60px -30px rgba(15, 23, 42, 0.45) !important;
+}
+
+.gradient-panel .display-4,
+.gradient-panel .display-5 {
+  line-height: 1.1;
+}
+
+.input-group-lg > .form-control {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.placeholder-glow {
+  transition: all var(--transition-base);
+}
+
+.visually-hidden.force-visible {
+  position: static !important;
+  width: auto;
+  height: auto;
+  clip: auto;
+}
+
+.card {
+  border: 1px solid rgba(15, 23, 42, 0.04);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .auth-card {
+    border-radius: 0;
+    box-shadow: none !important;
+  }
+
+  .otp-group .form-control {
+    width: 44px;
+    height: 56px;
+  }
+
+  .readme-block {
+    border-radius: 10px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .auth-card {
+    max-width: 1140px;
+  }
+
+  .wide-layout .auth-card {
+    max-width: 1280px;
+  }
+}
+
